@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>みっぴーアドベンチャー</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <div id="gameUI">
+            <div id="startScreen" class="screen">
+                <h1>みっぴーアドベンチャー</h1>
+                <button id="startButton">ゲーム開始</button>
+            </div>
+            <div id="gameOverScreen" class="screen hidden">
+                <h1>ゲームオーバー</h1>
+                <div id="gameOverScore" class="score-display">
+                    <p>スコア: <span id="gameOverScoreValue">0</span>点</p>
+                </div>
+                <button id="restartButton">再開</button>
+            </div>
+            <div id="gameWinScreen" class="screen hidden">
+                <h1>おめでとう！</h1>
+                <div id="finalScore" class="score-display">
+                    <p>最終スコア: <span id="finalScoreValue">0</span>点</p>
+                </div>
+                <button id="playAgainButton">もう一度</button>
+            </div>
+        </div>
+        <div id="mobileControls" class="mobile-only">
+            <div class="control-group">
+                <button id="leftBtn" class="control-btn">←</button>
+                <button id="rightBtn" class="control-btn">→</button>
+            </div>
+            <div class="control-group">
+                <button id="jumpBtn" class="control-btn">ジャンプ</button>
+            </div>
+        </div>
+        
+        <div id="audioControls">
+            <button id="bgmToggle" class="audio-btn">🔊 音楽</button>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/physics.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/enemy.js"></script>
+    <script src="js/level.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
